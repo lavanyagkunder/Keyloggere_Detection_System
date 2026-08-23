@@ -1,0 +1,26 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Trained models & generated data (regenerate with `python main.py train`)
+models/*.joblib
+data/*.csv
+
+# Runtime logs & alert DB
+logs/*.log
+logs/*.db
+
+# OS / editor cruft
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# pytest
+.pytest_cache/

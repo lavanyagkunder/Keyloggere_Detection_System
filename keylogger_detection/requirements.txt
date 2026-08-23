@@ -1,0 +1,9 @@
+psutil>=5.9.0
+scikit-learn>=1.3.0
+pandas>=2.0.0
+numpy>=1.24.0
+joblib>=1.3.0
+pynput>=1.7.6
+
+# Windows-only extras (autostart / window-visibility / signature checks)
+pywin32>=306; sys_platform == "win32"
